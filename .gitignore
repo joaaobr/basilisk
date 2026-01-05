@@ -1,0 +1,5 @@
+*.elf
+*.iso
+*.o
+*.log
+program
